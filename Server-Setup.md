@@ -1,11 +1,11 @@
 The following is a general setup guide for the server and applications using the Core Framework(CFW). Depending on the application there might be additional steps needed to make the system fully functional.
 
-## System Requirements
+# System Requirements
 *   **Java:** JDK 1.8 or higher. JRE is not enough, The H2 database needs the javac executable on the classpath to be able to compile database procedures.
 *   **OS:** Operating systems that support Java. Some applications might have limited support for operating systems.
 *   **Capacity:** Depends on the implementations used and the load on the system, a minimum of 4GB RAM and 4 x 1.6 GHz Cores is recommended.
 
-## Setup Guide
+# Setup Guide
 
 1.  **Install JDK:** Install JDK 1.8 or higher. The /bin-Folder has to be added to the PATH environment variable so that the javac executable can be found.
 2.  **Download:** Get the .zip-File with the application binaries.
