@@ -12,5 +12,8 @@ Take a snapshot of the database and export the database content as an SQL file t
     - **Data:** the "./datastore" directory
     - **Extensions:** Any custom extensions you have placed yourself in the "./extensions" folder. Do not overwrite  the whole folder as it probably contains newer versions of application files.
 4. Stop the old version in case it is running, and start the new version using "start.sh" or "start.cmd".
-5. In case there is no error in the log file, check if you can login and the data of the application is fine. In case of errors its probably caused by the database file having to be migrated. Check the next section, else check the Troubleshooting guide
+5. In case there is no error in the log file, check if you can login and the data of the application is fine. In case of errors its probably caused by the database file having to be migrated. Check the next section, else check the [Troubleshooting Guide](https://github.com/xresch/CoreFramework/wiki/Troubleshooting)
+
+# Migrating the Database File
+
 
