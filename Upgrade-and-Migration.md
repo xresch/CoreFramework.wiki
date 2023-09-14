@@ -4,7 +4,7 @@ The following guide helps you doing the right steps for upgrading/migrating to a
 Take a snapshot of the database and export the database content as an SQL file to backup all you data:
 ![image](https://github.com/xresch/CoreFramework/assets/29665964/514123c9-fbcd-4120-b209-3785b4b0cb25)
 
-# Upgrading to a newer Version
+# Upgrading to a Newer Version
 1. Download the binaries 
 2. Unzip the new version to the target directory.
 3. Copy from the old version:
