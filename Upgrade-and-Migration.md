@@ -55,5 +55,6 @@ To migrate to a newer database file version, do the following:
 5. Navigate to "Admin >> System Analytics >> DB Analytics".
 6. Click Import and paste the path to the SQL-script file into the field and click import
 7. After getting a success message, you should be able to see all your data again. 
-8. Logout and login again with the admin account, but don't use the default password but your own from the imported database.
+8. Restart the application to make sure all the data caches are properly loaded.
+9. Login again with the admin account, but don't use the default password but your own from the imported database.
 
