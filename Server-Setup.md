@@ -12,7 +12,7 @@ The following is a general setup guide for the server and applications using the
 3.  **Unzip:** Unzip the files to the folder where the application should be located.
 4.  **Configuration:** Open ./config/cfw.properties and adjust the properties to fit your needs.
 5.  **Start:** Start the application using the start script in the root folder.
-6.  **Default Login:** Use http://localhost:{port}/ to access the application. Use the default user 'admin' with password 'admin'.
+6.  **Default Login:** Use http://localhost:{port}/ (if port was not changed: http://localhost:8888) to access the application. Use the default user 'admin' with password 'admin'.
 7.  **Change Default Password:** Change the default password of the admin user using "Menu Bar >> Username >> Change Password".
 8.  **Configuration(Optional):** Go to "Menu Bar >> Admin >> Configuration" to adjust the configuration of your application.
 9.  **Context Settings(Optional):** If your application provides Context Settings, you might need to add such settings before you can make use of certain features. Go to "Menubar >> Admin >> Context Settings" to add context settings for your needs.
