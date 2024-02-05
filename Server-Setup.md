@@ -2,7 +2,7 @@ The following is a general setup guide for the server and applications using the
 
 # System Requirements
 *   **Java:** Java 17 or higher.
-*   **Capacity:** Depends on the implementations used and the load on the system, a minimum of 4GB RAM and 4 x 1.6 GHz Cores is recommended.
+*   **Capacity:** Depends on the implementations used and the load on the system, a minimum of 1GB RAM and 2 x 1.6 GHz Cores is recommended.
 
 # Setup Guide
 
