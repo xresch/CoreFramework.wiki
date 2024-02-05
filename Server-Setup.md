@@ -6,7 +6,7 @@ The following is a general setup guide for the server and applications using the
 
 # Setup Guide
 
-1.  **Install JDK:** Install Java 17 or higher. The /bin-Folder has to be added to the PATH environment variable so that the javac executable can be found.
+1.  **Install Java:** Install Java 17 or higher. The /bin-Folder has to be added to the PATH environment variable so that the javac executable can be found.
 2.  **Download:** Get the .zip-File with the application binaries.
 3.  **Unzip:** Unzip the files to the folder where the application should be located.
 4.  **Configuration:** Open ./config/cfw.properties and adjust the properties to fit your needs.
