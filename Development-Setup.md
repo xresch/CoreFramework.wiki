@@ -4,7 +4,7 @@ You can find an example project in the following GitHub repository: [CoreFramewo
 
 The following tools are needed to develop with the Core Framework:
 
-*   Java OpenJDK 8 or higher
+*   Java OpenJDK 17 or higher
 *   Eclipse IDE
 *   Apache Maven
 *   Git Client(e.g. Tortoise Git)
